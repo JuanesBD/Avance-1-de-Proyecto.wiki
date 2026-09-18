@@ -20,6 +20,6 @@
 
 ## MockUps
 
-[Acceso al sistema](url)
+[Acceso al sistema](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/Acceso-al-Sistema)
 
 [Formulario para reportar un accidente o incidente](url)
