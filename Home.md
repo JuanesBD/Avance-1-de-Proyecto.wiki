@@ -31,3 +31,10 @@ El sistema conecta a cuatro tipos de usuario: Trabajador, Profesional SST, Coord
 - **Tablero estadístico** para identificar tendencias de accidentalidad.
 - **Exportación del informe de investigación** en PDF.
 - **Trazabilidad completa** del estado del caso hasta su cierre.
+
+##Grupo de Trabajo
+
+| Miembro| Codigo| Rol|Tareas |
+|---------------|--------|-------------|----------------|
+| [ID01](URL)   | Nombre | Texto descriptivo |textodescrip|
+| [ID02](URL)   | Nombre | Texto descriptivo |texttoewdeip|
