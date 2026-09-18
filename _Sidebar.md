@@ -22,4 +22,4 @@
 
 [Acceso al sistema](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/Acceso-al-Sistema)
 
-[Formulario para reportar un accidente o incidente](url)
+[Formulario para reportar un accidente o incidente](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/Formulario-para-reportar-un-accidente-o-incidente)
