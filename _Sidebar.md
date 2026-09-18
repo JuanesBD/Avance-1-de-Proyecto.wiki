@@ -17,3 +17,9 @@
 ## Herramientas
 
 [Teconologias](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/HERRAMIENTAS)
+
+## MockUps
+
+[Acceso al sistema](url)
+
+[Formulario para reportar un accidente o incidente](url)
