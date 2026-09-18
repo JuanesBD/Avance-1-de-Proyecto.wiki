@@ -1,2 +1,2 @@
 ## Requerimientos
-[Requerimientos no funcionales](url)
+[Requerimientos no funcionales](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/Requerimientos-no-funcionales)
