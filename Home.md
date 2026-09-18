@@ -37,5 +37,5 @@ El sistema conecta a cuatro tipos de usuario: Trabajador, Profesional SST, Coord
 | Miembro| Codigo| Rol|Tareas |
 |---------------|--------|-------------|----------------|
 | Juan Esteban Aponte   | 2220241096|Backend Developer / Base de datos |Desarrollar la base de datos,generador de eventos|
-| [ID02](URL)   | Nombre | Texto descriptivo |texttoewdeip|
-| [ID02](URL)   | Nombre | Texto descriptivo |texttoewdeip|
+| Miguel Bonilla   | Nombre | Texto descriptivo |texttoewdeip|
+| Nicolas Tovar   | Nombre | Texto descriptivo |texttoewdeip|
