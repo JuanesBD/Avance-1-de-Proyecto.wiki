@@ -1,7 +1,7 @@
 # Listado de usuarios
 Historia | Descripción | Prioridad | Criterios de aceptación
 -- | -- | -- | --
-HU01 Iniciar sesión | Como Trabajador, quiero iniciar sesión, para acceder de forma segura a las funciones que corresponden a mi rol. | Alta | El sistema valida correo y contraseña. Si los datos son incorrectos, muestra un mensaje claro sin revelar información sensible. Al autenticarse, el usuario ve su panel principal.
+[HU01](HU01) Iniciar sesión | Como Trabajador, quiero iniciar sesión, para acceder de forma segura a las funciones que corresponden a mi rol. | Alta | El sistema valida correo y contraseña. Si los datos son incorrectos, muestra un mensaje claro sin revelar información sensible. Al autenticarse, el usuario ve su panel principal.
 HU02 Reportar un accidente o incidente | Como Trabajador, quiero reportar un accidente o incidente, para informar oportunamente un evento ocurrido durante el trabajo. | Alta | El formulario exige tipo de evento, lugar, fecha, hora y descripción. El usuario puede indicar si hubo personas afectadas o testigos. El reporte recibe un código único y estado Reportado.
 HU03 Registrar personas involucradas | Como Trabajador, quiero registrar personas involucradas, para identificar a afectados y testigos del evento. | Alta | El reporte diferencia personas afectadas y testigos. Cada persona incluye nombre, identificación y datos de contacto básicos. Un incidente puede registrarse sin persona lesionada.
 HU04 Adjuntar evidencia | Como Trabajador, quiero adjuntar evidencia, para respaldar el reporte con fotografías o documentos. | Media | Se aceptan formatos de imagen y PDF definidos por el sistema. El sistema informa si el archivo supera el tamaño permitido. La evidencia queda vinculada al evento correcto.
