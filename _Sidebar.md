@@ -12,4 +12,4 @@
 
 [Diagrama Secuencias](https://github.com/JuanesBD/Avance-1-de-Proyecto/blob/main/DiagramaSecuencias.jpg)
 
-[Diagrama E-R](https://github.com/JuanesBD/Avance-1-de-Proyecto/blob/main/diagrama_er.png)
+[Diagrama E-R](https://github.com/JuanesBD/Avance-1-de-Proyecto/blob/main/DIAGRAMA%20ER.png)
