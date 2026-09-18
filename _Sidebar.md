@@ -16,4 +16,4 @@
 
 ## Herramientas
 
-[Teconologias](url)
+[Teconologias](https://github.com/JuanesBD/Avance-1-de-Proyecto/wiki/HERRAMIENTAS)
